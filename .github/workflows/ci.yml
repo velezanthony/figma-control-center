@@ -69,7 +69,7 @@ jobs:
       # (playwright.config.ts): without them a flaky failure leaves no evidence.
       - name: Upload Playwright results
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: playwright-results
           path: |
