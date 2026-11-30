@@ -68,7 +68,7 @@
 		"@types/pngjs": "^6.0.5",
 		"@types/ws": "^8.18.2",
 		"@vitest/coverage-v8": "5.1.0",
-		"dependency-cruiser": "18.7.2",
+		"dependency-cruiser": "18.9.0",
 		"drizzle-kit": "0.31.11",
 		"esbuild": "^0.28.2",
 		"eslint": "^10.14.0",
